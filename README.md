@@ -1,5 +1,11 @@
 # SnapSort Camera Recycling Classifier
 
+<!-- portfolio-card -->
+<p align="center">
+  <img src="docs/assets/project-card.svg" alt="snapsort-camera-recycling-classifier project card" width="100%" />
+</p>
+<!-- /portfolio-card -->
+
 SnapSort is a Streamlit camera app that uses a pretrained PyTorch image model to classify common objects into recycling-style bins.
 
 It is built as a practical computer vision MVP: take a photo, run the model, map the top ImageNet label into a simple waste category, and show the result with confidence.
